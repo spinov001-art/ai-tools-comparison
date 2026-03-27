@@ -111,6 +111,16 @@ This comparison is updated **monthly**. Last update: March 24, 2026.
 
 Want to contribute a benchmark? [Open a PR](https://github.com/Spinov001-art/ai-tools-comparison/pulls).
 
+
+
+---
+
+## Author
+
+Built by Alex Spinov — production-grade web scrapers and data tools.
+
+- [88+ scrapers on Apify](https://apify.com/knotless_cadence) | Email: **spinov001@gmail.com**
+
 ## License
 
 MIT
